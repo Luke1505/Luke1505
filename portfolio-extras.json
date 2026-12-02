@@ -1,0 +1,75 @@
+{
+  "$schema": "https://megaluke.de/portfolio-extras.schema.json",
+  "contributions": {
+    "excludeRepos": [],
+    "repoMetadata": {
+      "MinecraftEvolve/MCED": {
+        "role": "Core Maintainer",
+        "primaryLanguage": "TypeScript",
+        "summary": "Desktop GUI config editor, game launcher, crash analyzer, and backup engine for Minecraft modpacks."
+      },
+      "tweaked-programs/cccbridge": {
+        "role": "Contributor & Fork Maintainer",
+        "primaryLanguage": "Java",
+        "summary": "Implemented the Train Station peripheral for both Forge and Fabric 1.18.2 to control Create trains from ComputerCraft Lua."
+      },
+      "pelican/panel": {
+        "role": "Contributor",
+        "primaryLanguage": "PHP",
+        "summary": "Fixed egg validation schema rules for the Garry's Mod server configuration in Pelican Panel."
+      }
+    }
+  },
+  "repoManifests": {
+    "Luke1505/cccbridge": {
+      "title": "CC:C Bridge",
+      "tagline": "ComputerCraft & Create compatibility mod with Train Station Lua peripherals.",
+      "description": "Maintained fork and upstream contributions connecting CC:Tweaked computers to Create contraptions, adding Display Sources, Kinetic Targets, RedRouters, and Train Station peripherals for Lua scripts.",
+      "category": "mods",
+      "visibility": "public",
+      "interactiveStage": true,
+      "priority": 90,
+      "maintainedFork": true,
+      "upstreamRepo": "tweaked-programs/cccbridge",
+      "tags": [
+        "Java",
+        "Forge / Fabric",
+        "Lua API"
+      ],
+      "highlights": [
+        "Authored TrainPeripheral Lua bindings for Forge and Fabric 1.18.2",
+        "Reads live Create stress units (SU) and drives Display Boards via Lua"
+      ],
+      "preview": {
+        "type": "widget",
+        "widgetId": "cccbridge",
+        "label": "Interactive CraftOS Console"
+      }
+    }
+  },
+  "standaloneProjects": [
+    {
+      "id": "crewvolution",
+      "title": "Crewvolution",
+      "tagline": "Event crew scheduling platform with shift swaps, availability tracking, and multi-channel alerts.",
+      "description": "Full-stack TypeScript monorepo built with Next.js, PostgreSQL, Redis, and Docker to replace spreadsheets for gaming fairs and live event crews.",
+      "category": "systems",
+      "visibility": "private-teaser",
+      "interactiveStage": false,
+      "priority": 92,
+      "primaryLanguage": "TypeScript",
+      "statusChip": "Private · Live",
+      "statusNote": "Private repository · Live at crewvolution.com",
+      "homepageUrl": "https://crewvolution.com",
+      "tags": [
+        "TypeScript",
+        "Next.js",
+        "Docker"
+      ],
+      "highlights": [
+        "Smart shift scheduling, swap requests, and crew availability tracking",
+        "Multi-channel Discord, email, and SMS notifications in production"
+      ]
+    }
+  ]
+}
