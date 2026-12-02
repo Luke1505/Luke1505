@@ -9,7 +9,7 @@
         "summary": "Desktop GUI config editor, game launcher, crash analyzer, and backup engine for Minecraft modpacks."
       },
       "tweaked-programs/cccbridge": {
-        "role": "Contributor & Fork Maintainer",
+        "role": "Contributor",
         "primaryLanguage": "Java",
         "summary": "Implemented the Train Station peripheral for both Forge and Fabric 1.18.2 to control Create trains from ComputerCraft Lua."
       },
@@ -24,12 +24,13 @@
     "Luke1505/cccbridge": {
       "title": "CC:C Bridge",
       "tagline": "ComputerCraft & Create compatibility mod with Train Station Lua peripherals.",
-      "description": "Maintained fork and upstream contributions connecting CC:Tweaked computers to Create contraptions, adding Display Sources, Kinetic Targets, RedRouters, and Train Station peripherals for Lua scripts.",
+      "description": "Upstream contributor connecting CC:Tweaked computers to Create contraptions, authoring Train Station Lua peripherals for Forge and Fabric 1.18.2 alongside Display Sources, Kinetic Targets, and RedRouters.",
       "category": "mods",
       "visibility": "public",
       "interactiveStage": true,
       "priority": 90,
-      "maintainedFork": true,
+      "maintainedFork": false,
+      "statusChip": "Contributor",
       "upstreamRepo": "tweaked-programs/cccbridge",
       "tags": [
         "Java",
