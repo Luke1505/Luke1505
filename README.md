@@ -28,7 +28,6 @@ Next thing I want to build: an open-source modular robot arm. Still on my desk i
 | [Crewvolution](https://crewvolution.com) | crew scheduling for events — born at a gaming fair |
 | [MultClient](https://github.com/Luke1505/MultClient) | silent Windows installer with `mult://` protocol and tray UI |
 | [MCED](https://github.com/MinecraftEvolve/MCED) | desktop config editor for Minecraft mod packs |
-| PoolDevice | Pi pool controller — my dad wanted the hot tub on his phone |
 
 ---
 
